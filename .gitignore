@@ -1,0 +1,15 @@
+# Large archives (exceed GitHub 100MB limit)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Logs
+*.log
+storage/logs/*.log
+login/storage/logs/*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
